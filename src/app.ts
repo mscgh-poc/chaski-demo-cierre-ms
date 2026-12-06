@@ -1,5 +1,6 @@
 import Fastify from 'fastify';
 
+// Chaski H10 bounded remediation check
 export function createApp() {
   const app = Fastify({ logger: false, bodyLimit: 16384 });
   app.addHook('onRequest', async (_request, reply) => {

@@ -1,3 +1,3 @@
 # Sonda del motor Chaski
 
-PR de prueba H05 (2026-12-06T21:18:15.886Z). No fusionar.
+Nuevo SHA para pr.synchronized (2026-12-06T21:18:21.467Z, variante failing-test). No fusionar.
